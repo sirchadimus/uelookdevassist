@@ -33,10 +33,13 @@ If installing a standalone plugin ZIP directly into a single project:
 
 Once enabled, open LookDev Assist from either location:
 
-- **Top Level Editor Toolbar:** Click the **LookDev Assist** layered prism icon.
-- **Main Menu:** **Tools → LookDev Assist**.
+- **Top Level Editor Toolbar:** Click the **LookDev Assist** layered prism icon in the plugin toolbar area.
+- **Main Menu:** **Window → LookDev Assist**.
 
-The window opens as a clean standalone/dockable Editor tab you can float on a second monitor or dock alongside your Level Viewport.
+LookDev Assist opens as a native **dockable Editor tab**:
+
+- **Split beside your Level Viewport:** Drag the **LookDev Assist** tab onto any edge of your Level Viewport to work side-by-side with your scene.
+- **Float freely:** Undock it onto a second monitor (or anywhere on screen) for a clean, distraction-free workspace. Unreal automatically remembers your preferred docked or floating layout between sessions.
 
 ---
 

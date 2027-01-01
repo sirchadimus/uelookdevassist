@@ -11,7 +11,7 @@ Make sure you have at least one **CineCameraActor** placed in your level and fra
 
 <div class="lda-step" markdown>
 ### Step 2 — Open LookDev Assist
-Click the **LookDev Assist** icon in the top Level Editor toolbar *(or open **Tools → LookDev Assist**)*.
+Click the **LookDev Assist** icon in the top Level Editor toolbar *(or open **Window → LookDev Assist**)*. You can float it freely or drag the tab onto any edge of your Level Viewport to split side-by-side.
 
 Your scene cameras are detected automatically under **Cameras** in the top-left panel. Click the small **camera icon** on any row if you want to pilot your Level Viewport straight to that camera and adjust framing.
 </div>
