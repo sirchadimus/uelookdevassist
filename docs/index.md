@@ -2,6 +2,9 @@
 
 **Render. Compare. Refine.** — Zero-setup multi-camera, multi-pass, and Path Tracer still rendering with an integrated A/B Split-Wipe & Flicker timeline, built for **Character, Prop, and Environment Look-Dev Artists** in Unreal Engine.
 
+<!-- Replace https://www.fab.com with your live Fab product page URL once published -->
+**Available on Fab:** [View LookDev Assist on Fab](https://www.fab.com) *(listing link coming soon)*
+
 ![LookDev Assist Overview](assets/hero_cover.jpg){ .doc-hero }
 
 ---
@@ -16,32 +19,13 @@ Iterating on shaders, skin shading, lighting rigs, or material polish in Unreal 
 
 ## Key Features
 
-<div class="lda-grid" markdown>
-<div class="lda-card" markdown>
-#### Zero-Setup Multi-Camera
-Auto-detects every `CineCameraActor` in your level, pilots the viewport straight to any camera in one click, and batch-renders checked cameras automatically.
-</div>
-<div class="lda-card" markdown>
-#### 10 Built-In Passes + Custom AOVs
-Export Beauty, Lighting, Detail Lighting, Base Color, Metallic, Roughness, Specular, World Normal, Subsurface Color, Ambient Occlusion, and custom Post-Process Material AOVs in one click.
-</div>
-<div class="lda-card amber" markdown>
-#### Interactive A/B Comparisons
-Compare any two renders side-by-side with a draggable **Split Wipe**, instant **Flicker** (++space++), **Swap A⇄B**, synced pan/zoom, and **RGB / Alpha** matte inspection.
-</div>
-<div class="lda-card" markdown>
-#### Per-Camera Timeline & Persistent Notes
-Dedicated filmstrip tab per camera with timestamps, double-click external open, non-destructive `Import` / `Clear`, and filename-keyed artist notes that survive restarts.
-</div>
-<div class="lda-card amber" markdown>
-#### Deferred (Lumen) & Path Tracer
-Toggle between Lumen and Path Tracer in one click with dedicated controls for Samples/Pixel, Denoiser, Max Bounces, Filter Width, and cold-render shader protection.
-</div>
-<div class="lda-card" markdown>
-#### Studio Presets & Match Outliner Visibility
-Includes 8 built-in presets, custom user presets, full PNG/Alpha/EXR/JPEG output controls, VRAM safeguards, and automatic Outliner eye-icon visibility matching.
-</div>
-</div>
+- **Zero-Setup Multi-Camera Rendering:** Auto-detects every `CineCameraActor` in your level, lets you pilot the Level Viewport straight to any camera in one click, and batch-renders checked cameras automatically.
+- **10 Built-In Passes + Custom AOVs:** Export Beauty, Lighting Only, Detail Lighting, Base Color, Metallic, Roughness, Specular, World Normal, Subsurface Color, Ambient Occlusion, and custom Post-Process Material AOVs in one click.
+- **Interactive A/B Comparisons:** Compare any two renders side-by-side with a draggable **Split Wipe**, instant **Flicker** (++space++), **Swap A⇄B**, synced pan/zoom, and **RGB / Alpha** matte inspection.
+- **Per-Camera Timeline & Persistent Notes:** Dedicated filmstrip tab per camera with timestamps, double-click external open, non-destructive `Import` / `Clear`, and filename-keyed artist notes that survive restarts.
+- **Deferred (Lumen) & Path Tracer Support:** Switch between Lumen and Path Tracer in one click with dedicated controls for Samples/Pixel, Denoiser, Max Bounces, Filter Width, and cold-render shader protection.
+- **Studio Presets & Full Output Controls:** Includes 8 built-in presets, custom user presets, PNG (8/16-bit + Alpha), EXR (16/32-bit Linear), JPEG, custom resolutions, filename tokens, and VRAM safeguards.
+- **Match Outliner Visibility:** Hiding lights, light-rig folders, backdrops, post-process volumes, or meshes with the Outliner eye icon automatically hides them in renders without modifying or dirtying your level.
 
 ---
 
