@@ -125,3 +125,92 @@
 .lda-step h3 {
   margin-top: 0 !important;
 }
+
+/* ============================================================================
+   Left-Side Navigation Menu & Integrated Sub-Heading Polish
+   ============================================================================ */
+
+/* Subtle divider separating sidebar from main content on desktop */
+@media screen and (min-width: 76.25em) {
+  [data-md-color-scheme="slate"] .md-sidebar--primary {
+    border-right: 1px solid rgba(255, 255, 255, 0.07);
+    padding-right: 0.65rem;
+  }
+  [data-md-color-scheme="default"] .md-sidebar--primary {
+    border-right: 1px solid rgba(15, 23, 42, 0.08);
+    padding-right: 0.65rem;
+  }
+}
+
+/* Comfortable spacing between top-level collapsible sections */
+.md-nav--primary > .md-nav__list > .md-nav__item {
+  margin-bottom: 0.35rem;
+}
+
+/* Top-level collapsible section headers (Getting Started, Features & Controls, Help & Reference) */
+.md-nav--primary > .md-nav__list > .md-nav__item--nested > .md-nav__container > .md-nav__link {
+  font-weight: 700;
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.42rem 0.55rem;
+  border-radius: 6px;
+}
+
+[data-md-color-scheme="slate"] .md-nav--primary > .md-nav__list > .md-nav__item--nested > .md-nav__container > .md-nav__link {
+  color: #cbd5e1;
+}
+
+/* Individual page links: generous click targets, crisp hover & active pill */
+.md-nav--primary .md-nav__item:not(.md-nav__item--nested) > .md-nav__link {
+  padding: 0.36rem 0.65rem;
+  margin: 0.12rem 0;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+[data-md-color-scheme="slate"] .md-nav--primary .md-nav__link:hover {
+  background-color: rgba(255, 255, 255, 0.055);
+  color: #f8fafc;
+}
+
+[data-md-color-scheme="default"] .md-nav--primary .md-nav__link:hover {
+  background-color: rgba(15, 23, 42, 0.05);
+}
+
+/* Active page link highlight */
+.md-nav--primary .md-nav__link--active {
+  color: #38bdf8 !important;
+  font-weight: 600;
+  background-color: rgba(56, 189, 248, 0.12);
+}
+
+[data-md-color-scheme="default"] .md-nav--primary .md-nav__link--active {
+  color: #0284c7 !important;
+  background-color: rgba(2, 132, 199, 0.10);
+}
+
+/* Integrated in-page sub-headings nested cleanly beneath active page */
+.md-nav--secondary {
+  border-left: 2px solid rgba(56, 189, 248, 0.35);
+  margin: 0.2rem 0 0.45rem 0.75rem;
+  padding-left: 0.5rem;
+}
+
+.md-nav--secondary .md-nav__title {
+  display: none;
+}
+
+.md-nav--secondary .md-nav__link {
+  font-size: 0.71rem !important;
+  padding: 0.22rem 0.45rem !important;
+  opacity: 0.82;
+}
+
+.md-nav--secondary .md-nav__link:hover,
+.md-nav--secondary .md-nav__link--active {
+  opacity: 1;
+  background-color: transparent !important;
+}

@@ -4,10 +4,6 @@
 
 ![LookDev Assist Overview](assets/hero_cover.jpg){ .doc-hero }
 
-[:material-download: Installation Guide](installation.md){ .md-button .md-button--primary }
-[:material-rocket-launch: Quick Start Guide](quick-start.md){ .md-button }
-[:material-bug-outline: Support / Report a Bug](https://docs.google.com/forms/d/e/1FAIpQLSf9Kj5_hd9ILm6wzrVdcuyqogbfa-D_kgemeg2M8zPkPE8pJg/viewform){ .md-button }
-
 ---
 
 ## About the Plugin
