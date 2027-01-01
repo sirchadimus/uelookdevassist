@@ -1,0 +1,78 @@
+/* LookDev Assist brand theme — Dark Neutral Studio Slate + Sky Cyan & Warm Amber */
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #161616;
+  --md-primary-fg-color--light: #242424;
+  --md-primary-fg-color--dark: #0e0e0e;
+  --md-primary-bg-color: #f1f5f9;
+  --md-accent-fg-color: #38bdf8;
+  --md-typeset-a-color: #38bdf8;
+  --md-default-bg-color: #121212;
+  --md-default-bg-color--light: #1a1a1a;
+  --md-code-bg-color: #1a1a1a;
+}
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #141923;
+  --md-primary-bg-color: #f8fafc;
+  --md-accent-fg-color: #0284c7;
+  --md-typeset-a-color: #0284c7;
+}
+
+/* Signature cyan -> amber hairline accent along the top of the header */
+.md-header {
+  border-top: 2px solid transparent;
+  border-image: linear-gradient(90deg, #38bdf8 0%, #38bdf8 65%, #fbbf24 100%) 1;
+}
+
+/* Crisp rounded gallery screenshots */
+.md-typeset img.doc-hero,
+.md-typeset img.doc-shot {
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+  margin: 0.75rem 0 1.25rem;
+}
+
+/* Subtle CTA buttons */
+.md-typeset .md-button--primary {
+  background-color: #0284c7;
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+.md-typeset .md-button--primary:hover {
+  background-color: #0369a1;
+  border-color: #7dd3fc;
+}
+
+/* Clean feature cards grid on Home */
+.lda-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.85rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.lda-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-top: 2px solid #38bdf8;
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+}
+
+.lda-card.amber {
+  border-top-color: #fbbf24;
+}
+
+.lda-card h4 {
+  margin: 0 0 0.35rem !important;
+  font-size: 0.9rem;
+}
+
+.lda-card p {
+  margin: 0 !important;
+  font-size: 0.78rem;
+  opacity: 0.85;
+  line-height: 1.45;
+}
