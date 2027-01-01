@@ -25,37 +25,73 @@
   border-image: linear-gradient(90deg, #38bdf8 0%, #38bdf8 65%, #fbbf24 100%) 1;
 }
 
-/* Crisp rounded gallery screenshots */
+/* Crisp rounded documentation screenshots */
 .md-typeset img.doc-hero,
 .md-typeset img.doc-shot {
   border-radius: 10px;
-  border: 1px solid rgba(148, 163, 184, 0.2);
+  border: 1px solid rgba(148, 163, 184, 0.22);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
   margin: 0.75rem 0 1.25rem;
 }
 
-/* Subtle CTA buttons */
-.md-typeset .md-button--primary {
-  background-color: #0284c7;
+/* Fix Material dark-mode button visibility: explicit high-contrast borders & text at rest and hover */
+.md-typeset .md-button {
+  color: #e2e8f0;
+  background-color: #212121;
+  border: 1px solid #454545;
+  border-radius: 6px;
+  margin-right: 0.4rem;
+  margin-bottom: 0.4rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.md-typeset .md-button:hover,
+.md-typeset .md-button:focus {
+  color: #ffffff;
+  background-color: #2d2d2d;
   border-color: #38bdf8;
+}
+
+[data-md-color-scheme="default"] .md-typeset .md-button {
+  color: #0f172a;
+  background-color: #f1f5f9;
+  border: 1px solid #cbd5e1;
+}
+
+[data-md-color-scheme="default"] .md-typeset .md-button:hover,
+[data-md-color-scheme="default"] .md-typeset .md-button:focus {
+  color: #0f172a;
+  background-color: #e2e8f0;
+  border-color: #0284c7;
+}
+
+.md-typeset .md-button--primary,
+[data-md-color-scheme="default"] .md-typeset .md-button--primary {
+  background-color: #0284c7;
+  border: 1px solid #38bdf8;
   color: #ffffff;
 }
-.md-typeset .md-button--primary:hover {
+
+.md-typeset .md-button--primary:hover,
+.md-typeset .md-button--primary:focus,
+[data-md-color-scheme="default"] .md-typeset .md-button--primary:hover,
+[data-md-color-scheme="default"] .md-typeset .md-button--primary:focus {
   background-color: #0369a1;
   border-color: #7dd3fc;
+  color: #ffffff;
 }
 
 /* Clean feature cards grid on Home */
 .lda-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
   gap: 0.85rem;
   margin: 1.25rem 0 1.5rem;
 }
 
 .lda-card {
   background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(148, 163, 184, 0.16);
+  border: 1px solid rgba(148, 163, 184, 0.18);
   border-top: 2px solid #38bdf8;
   border-radius: 8px;
   padding: 0.9rem 1rem;
@@ -73,6 +109,19 @@
 .lda-card p {
   margin: 0 !important;
   font-size: 0.78rem;
-  opacity: 0.85;
+  opacity: 0.88;
   line-height: 1.45;
+}
+
+/* Step cards for Quick Start */
+.lda-step {
+  border-left: 3px solid #38bdf8;
+  background: rgba(255, 255, 255, 0.025);
+  border-radius: 0 8px 8px 0;
+  padding: 0.85rem 1.1rem;
+  margin: 0.9rem 0;
+}
+
+.lda-step h3 {
+  margin-top: 0 !important;
 }

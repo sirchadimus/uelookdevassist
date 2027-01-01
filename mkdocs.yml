@@ -24,9 +24,8 @@ theme:
         icon: material/weather-night
         name: Switch to dark mode
   features:
-    - navigation.tabs
-    - navigation.tabs.sticky
     - navigation.sections
+    - navigation.expand
     - navigation.top
     - navigation.footer
     - search.suggest
@@ -54,13 +53,22 @@ markdown_extensions:
       permalink: true
 
 nav:
-  - Home: index.md
-  - Installation: installation.md
-  - Workflow Guide: workflow.md
-  - Presets & Settings: presets-and-settings.md
-  - Troubleshooting: troubleshooting.md
-  - Changelog: changelog.md
-  - Support / Report a Bug: https://docs.google.com/forms/d/e/1FAIpQLSf9Kj5_hd9ILm6wzrVdcuyqogbfa-D_kgemeg2M8zPkPE8pJg/viewform
+  - Getting Started:
+      - Overview: index.md
+      - Installation Guide: installation.md
+      - Quick Start Guide: quick-start.md
+  - Features & Controls:
+      - Camera Select: cameras.md
+      - Presets: presets.md
+      - Render Settings: render-settings.md
+      - Output Settings: output-settings.md
+      - A/B Comparisons: ab-comparisons.md
+      - Timeline: timeline.md
+      - Deferred vs. Path Tracing: deferred-vs-path-tracing.md
+  - Help & Reference:
+      - Troubleshooting: troubleshooting.md
+      - Changelog: changelog.md
+      - Support / Report a Bug: https://docs.google.com/forms/d/e/1FAIpQLSf9Kj5_hd9ILm6wzrVdcuyqogbfa-D_kgemeg2M8zPkPE8pJg/viewform
 
 extra:
   generator: false
