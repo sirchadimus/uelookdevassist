@@ -24,6 +24,9 @@ When **PNG** is selected, check **Transparent Background (Alpha)** to preserve t
 ### Disable Tone Curve (Linear) — EXR
 When **EXR** is selected, check **Disable Tone Curve (Linear)** to bypass Unreal's filmic tone curve and export scene-referred linear data for external grading or compositing. *(LookDev Assist applies a soft preview tonemap in the in-plugin viewer so linear HDR EXRs still look readable on screen without altering the raw file on disk.)*
 
+!!! note "Opening 16-bit EXRs in Adobe Photoshop"
+    When `16-bit` EXR is selected, LookDev Assist writes genuine **16-bit half-float (`HALF`)** EXR files (~half the file size of 32-bit float). Because Adobe Photoshop does not have a 16-bit floating-point editing mode (only 16-bit integer and 32-bit float), Photoshop automatically displays *all* OpenEXR files in **32-bit** mode when opened. Applications like Nuke, DaVinci Resolve, and Blender read the native 16-bit half-float channels directly.
+
 ---
 
 ## Resolution
