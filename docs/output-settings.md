@@ -1,6 +1,6 @@
 # Output Settings
 
-Control your exported file format, bit depth, transparency/linear color, resolution, filename template, and export folder directly from the bottom of the left panel.
+Control your exported file format, bit depth, transparency/linear color, resolution, and export folder directly from the bottom of the left panel.
 
 ![Output Settings](assets/presets_output.jpg){ .doc-shot }
 
@@ -35,24 +35,20 @@ Pick a preset from the **Resolution** dropdown—**1080p (`1920×1080`)**, **144
 
 ---
 
-## File Name Format Tokens
+## File Naming & Organization
 
-Customize how rendered files are named using any combination of these tokens:
+LookDev Assist automatically names each render cleanly using the camera name, pass name, and render timestamp so successive iterations and multi-pass batches never overwrite each other:
 
-| Token | Expands To |
-| :--- | :--- |
-| `{camera_name}` | Sanitized camera actor label (e.g. `Camera_01_Front`) |
-| `{pass_name}` | Render pass or Custom AOV name (e.g. `Beauty`, `WorldNormal`, `ZDepth`) |
-| `{date}` | Render timestamp (`YYYYMMDD_HHMMSS`) |
-| `{frame_number}` | Frame index (`0000`) |
-
-**Default format:**
 ```text
-{camera_name}_{pass_name}_{date}
+<ExportLocation>/<CameraName>/<CameraName>_<PassName>_<YYYYMMDD_HHMMSS>.<ext>
 ```
 
-!!! note "Multi-Pass Naming Safety"
-    If you render multiple passes at once and omit `{pass_name}` from your template, LookDev Assist automatically appends `_{pass_name}` so passes never overwrite each other.
+For example:
+
+```text
+.../Renders/Camera_01_Front/Camera_01_Front_Beauty_20260412_143022.png
+.../Renders/Camera_01_Front/Camera_01_Front_WorldNormal_20260412_143022.png
+```
 
 ---
 

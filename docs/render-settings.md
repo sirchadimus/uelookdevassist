@@ -28,7 +28,7 @@ Check any combination of the **10 built-in passes** (or click **All** / **None**
 
 ### Custom Post-Process Material AOVs
 1. Click **`+ Add AOV`** under **Custom AOVs**.
-2. Enter a **Pass Name** (e.g. `ZDepth`, `Clay`, `Wireframe`)—used for both the timeline badge and the `{pass_name}` filename token.
+2. Enter a **Pass Name** (e.g. `ZDepth`, `Clay`, `Wireframe`)—used for both the timeline badge and the exported filename.
 3. Assign any **Post-Process Material** (or Material Instance) via the asset picker.
 4. Keep the checkbox enabled to batch-export it alongside your built-in passes.
 
