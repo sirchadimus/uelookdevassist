@@ -81,6 +81,44 @@
   color: #ffffff;
 }
 
+/* Clean top CTA row on Overview (Quick Start button + Fab link) */
+.lda-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.15rem;
+  margin: 0.9rem 0 0.6rem;
+}
+
+.lda-cta-row p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1.1rem;
+  margin: 0 !important;
+}
+
+.lda-cta-row .md-button {
+  margin: 0 !important;
+  padding: 0.45rem 1rem;
+  font-size: 0.78rem;
+}
+
+.lda-fab-link {
+  font-size: 0.8rem;
+  opacity: 0.92;
+}
+
+/* Generous breathing room on Overview Key Features bullets */
+.lda-features ul {
+  margin-top: 0.5rem;
+}
+
+.lda-features li {
+  margin-bottom: 0.55rem;
+  line-height: 1.55;
+}
+
 /* Clean feature cards grid on Home */
 .lda-grid {
   display: grid;

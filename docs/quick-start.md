@@ -18,7 +18,7 @@ Your scene cameras are detected automatically under **Cameras** in the top-left 
 
 <div class="lda-step" markdown>
 ### Step 3 — Pick a Preset & Hit Render
-1. Check the camera(s) you want to render.
+1. Check the camera(s) you want to render *(cameras start unchecked on a new session—check one or click **All**)*.
 2. Leave **Presets** on **Quick Draft (Default)** *(1080p PNG Beauty — fast and clean for look-dev iterations)*.
 3. Click the blue **Render** button at the bottom left.
 

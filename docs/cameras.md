@@ -8,6 +8,8 @@ LookDev Assist automatically detects every `CineCameraActor` in your active leve
 
 ## Camera List Controls
 
+The section header displays **`Cameras (checked/total)`** (for example, `Cameras (0/3)`). On a new session launch, cameras start **unchecked** so you always choose which angles to render—and the bottom button prompts **`Select Camera(s) to Render`** until at least one camera is checked.
+
 | Control | Description |
 | :--- | :--- |
 | **Checkbox** | Marks a camera to be included in the next render batch. Checked cameras show a green **`● RENDER`** tag. |

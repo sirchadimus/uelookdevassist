@@ -1,9 +1,12 @@
 # LookDev Assist
 
-**Render. Compare. Refine.** — Zero-setup multi-camera, multi-pass, and Path Tracer still rendering with an integrated A/B Split-Wipe & Flicker timeline, built for **Character, Prop, and Environment Look-Dev Artists** in Unreal Engine.
+**Render. Compare. Refine.** — Zero-setup multi-camera, multi-pass, and Path Tracer still rendering with a built-in A/B Split-Wipe & Flicker timeline, made for **Character, Prop, and Environment Look-Dev Artists** in Unreal Engine.
 
-<!-- Replace https://www.fab.com with your live Fab product page URL once published -->
-**Available on Fab:** [View LookDev Assist on Fab](https://www.fab.com) *(listing link coming soon)*
+<!-- FAB LINK: Replace https://www.fab.com below with your live Fab listing URL once published -->
+<div class="lda-cta-row" markdown>
+[Quick Start Guide :material-arrow-right:](quick-start.md){ .md-button .md-button--primary }
+<span class="lda-fab-link"><strong>Available on Fab:</strong> <a href="https://www.fab.com" target="_blank" rel="noopener">View LookDev Assist on Fab</a> <em>(listing link coming soon)</em></span>
+</div>
 
 ![LookDev Assist Overview](assets/hero_cover.jpg){ .doc-hero }
 
@@ -11,21 +14,25 @@
 
 ## About the Plugin
 
-Iterating on shaders, skin shading, lighting rigs, or material polish in Unreal Engine typically means building Level Sequences, configuring Movie Render Queue / Graph settings, exporting stills to disk, and switching over to an external image viewer to compare versions.
+Checking a skin shader tweak, lighting rig change, or roughness adjustment in Unreal normally means wiring up a Level Sequence, configuring Movie Render Queue or Movie Render Graph, exporting stills to disk, and alt-tabbing to an external viewer to compare iterations.
 
-**LookDev Assist** streamlines that entire look-dev loop into a single clean Editor window—**no Sequencer or Movie Render Queue setup required**.
+**LookDev Assist** pulls that entire loop into a single dockable Editor tab—split it beside your Level Viewport or float it cleanly on a second monitor, with **zero Sequencer or Movie Render Queue setup required**.
 
 ---
 
 ## Key Features
 
-- **Zero-Setup Multi-Camera Rendering:** Auto-detects every `CineCameraActor` in your level, lets you pilot the Level Viewport straight to any camera in one click, and batch-renders checked cameras automatically.
-- **10 Built-In Passes + Custom AOVs:** Export Beauty, Lighting Only, Detail Lighting, Base Color, Metallic, Roughness, Specular, World Normal, Subsurface Color, Ambient Occlusion, and custom Post-Process Material AOVs in one click.
-- **Interactive A/B Comparisons:** Compare any two renders side-by-side with a draggable **Split Wipe**, instant **Flicker** (++space++), **Swap A⇄B**, synced pan/zoom, and **RGB / Alpha** matte inspection.
-- **Per-Camera Timeline & Persistent Notes:** Dedicated filmstrip tab per camera with timestamps, double-click external open, non-destructive `Import` / `Clear`, and filename-keyed artist notes that survive restarts.
-- **Deferred (Lumen) & Path Tracer Support:** Switch between Lumen and Path Tracer in one click with dedicated controls for Samples/Pixel, Denoiser, Max Bounces, Filter Width, and cold-render shader protection.
-- **Studio Presets & Full Output Controls:** Includes 8 built-in presets, custom user presets, PNG (8/16-bit + Alpha), EXR (16/32-bit Linear), JPEG, custom resolutions, filename tokens, and VRAM safeguards.
-- **Match Outliner Visibility:** Hiding lights, light-rig folders, backdrops, post-process volumes, or meshes with the Outliner eye icon automatically hides them in renders without modifying or dirtying your level.
+<div class="lda-features" markdown>
+
+- **Zero-Setup Multi-Camera Batching:** Detects every `CineCameraActor` in your level, lets you pilot the viewport to any camera in one click, and renders checked angles automatically.
+- **10 Built-In Passes + Custom AOVs:** Batch-export Beauty, Lighting, and PBR diagnostic buffers alongside your own Post-Process Material AOVs in one pass.
+- **Interactive A/B Comparisons:** Inspect changes right inside Unreal with a draggable **Split Wipe**, instant **Flicker** (++space++), **Swap A⇄B**, synced pan/zoom, and an **RGB / Alpha** matte view.
+- **Per-Camera Timeline & Persistent Notes:** Dedicated filmstrip tabs with timestamps, double-click external open, non-destructive `Import` / `Clear`, and filename-keyed notes that survive restarts.
+- **One-Click Lumen & Path Tracer:** Switch between Deferred (Lumen) and Path Tracer instantly, with dedicated Path Tracer controls and automatic cold-render shader flushing.
+- **Presets & Production Output:** 8 built-in presets plus custom project presets, PNG / EXR / JPEG export with alpha and linear workflows, custom resolutions, and VRAM safeguards.
+- **Match Outliner Visibility:** Hide lights, light-rig folders, backdrops, post-process volumes, or meshes with the Outliner eye icon—your renders match automatically without dirtying the level.
+
+</div>
 
 ---
 
@@ -48,5 +55,6 @@ Iterating on shaders, skin shading, lighting rigs, or material polish in Unreal 
 
 LookDev Assist never writes temporary sequences, caches, or user files into your `Content/` or `Plugins/` folders:
 
-- **Settings & Custom Presets:** `<YourProject>/Saved/LookDevAssist/`
-- **Rendered Images & Persistent Notes:** Your chosen **Export Location** *(defaults to `<YourProject>/Saved/LookDevAssist/Renders/`)*
+- **Last-Used Settings & Export Location:** `<YourProject>/Saved/LookDevAssist/lookdev_settings.json`
+- **Custom Presets:** `<YourProject>/Saved/LookDevAssist/Presets/`
+- **Rendered Images & Persistent Notes:** Your chosen **Export Location** *(defaults to `<YourProject>/Saved/LookDevAssist/Renders/`, with notes stored in `lookdev_timeline.json`)*

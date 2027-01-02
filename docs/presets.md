@@ -19,7 +19,7 @@ Built-in presets are marked **`Default`** in the dropdown and stay protected so 
 | **Path Tracer Draft** | Path Tracer | Beauty | `1920×1080` | PNG 8-bit | 64 SPP · Denoiser ON · 12 Bounces · Filter 2.0 · 8 Warm-Up |
 | **Path Tracer High Quality** | Path Tracer | Beauty | `3840×2160` | PNG 16-bit | 256 SPP · Denoiser ON · 16 Bounces · Filter 2.0 · Disable Streaming · Nanite RT |
 | **AOV Breakdown** | Deferred (Lumen) | 8 Passes *(Beauty, Detail Lighting, Base Color, Metallic, Roughness, Specular, World Normal, AO)* | `2560×1440` | PNG 8-bit | 4 Spatial · AA None · 24 Warm-Up · Disable Streaming |
-| **Linear EXR Comp** | Deferred (Lumen) | 7 Passes *(Beauty + 6 PBR Buffers)* | `3840×2160` | EXR 16-bit Linear | Disable Tone Curve ON · 8 Spatial · AA None · 32 Warm-Up · Lumen Boost · VSM HQ |
+| **Linear EXR Comp** | Deferred (Lumen) | 7 Passes *(Beauty + 6 PBR Buffers)* | `3840×2160` | EXR 16-bit Linear | Disable Tone Curve ON · 8 Spatial · AA None · 32 Warm-Up · Disable Streaming · Lumen Boost · VSM HQ · Nanite RT |
 
 ---
 
